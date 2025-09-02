@@ -1,0 +1,395 @@
+# =============================================================================
+# .gitignore for Recite Words Backend Project
+# =============================================================================
+
+# ================================
+# Python 相关文件
+# ================================
+
+# 字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C 扩展
+*.so
+
+# 分发/打包
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# 单元测试/覆盖率报告
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# 虚拟环境
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mkdocs
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Cython
+cython_debug/
+
+# ================================
+# 数据库相关
+# ================================
+
+# SQLite 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL
+*.pgsql
+
+# MySQL
+*.mysql
+
+# 数据库备份文件
+*.sql.bak
+*.dump
+
+# ================================
+# 日志文件
+# ================================
+
+# 通用日志文件
+*.log
+logs/
+log/
+
+# 特定应用日志
+app.log
+error.log
+access.log
+debug.log
+
+# ================================
+# 配置和环境文件
+# ================================
+
+# 环境变量文件
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+
+# 配置文件（包含敏感信息）
+config.ini
+settings.ini
+secrets.json
+
+# ================================
+# IDE 和编辑器
+# ================================
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*~
+*.swp
+*.swo
+
+# Emacs
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ================================
+# 操作系统生成的文件
+# ================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ================================
+# Docker 相关
+# ================================
+
+
+# Docker Compose 覆盖文件
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# ================================
+# 临时文件和缓存
+# ================================
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+# 缓存目录
+cache/
+.cache/
+tmp/
+temp/
+
+# ================================
+# 媒体文件（如果不需要版本控制）
+# ================================
+
+# 图片文件（根据需要取消注释）
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.bmp
+# *.tiff
+# *.ico
+
+# 音频文件（根据需要取消注释）
+# *.mp3
+# *.wav
+# *.flac
+# *.aac
+
+# 视频文件（根据需要取消注释）
+# *.mp4
+# *.avi
+# *.mkv
+# *.mov
+
+# ================================
+# 文档和归档文件
+# ================================
+
+# 压缩文件（根据需要取消注释）
+# *.zip
+# *.rar
+# *.7z
+# *.tar
+# *.gz
+# *.bz2
+# *.xz
+
+# 文档文件（根据需要取消注释）
+# *.pdf
+# *.doc
+# *.docx
+# *.xls
+# *.xlsx
+# *.ppt
+# *.pptx
+
+# ================================
+# 安全和密钥文件
+# ================================
+
+# SSL 证书和密钥
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# SSH 密钥
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# GPG 密钥
+*.gpg
+*.asc
+
+# ================================
+# 项目特定文件
+# ================================
+
+# 上传文件目录
+uploads/
+static/uploads/
+media/
+
+# 用户生成内容
+user_data/
+user_files/
+
+# 测试数据
+test_data/
+fixtures/
+
+# 迁移文件（根据需要调整）
+# migrations/
+
+# ================================
+# 自定义规则区域
+# ================================
+# 在此处添加项目特定的忽略规则
+
+# 示例：
+# custom_config.py
+# local_settings.py
+# development.ini
+
+# ================================
+# 强制包含的文件（使用 ! 前缀）
+# ================================
+# 如果需要强制包含某些通常被忽略的文件，请在此处添加
+
+# 示例：
+# !important_config.example
+# !.gitkeep
+
+# =============================================================================
+# 注意事项：
+# 1. 以 # 开头的行是注释
+# 2. 空行会被忽略
+# 3. 使用 / 结尾表示目录
+# 4. 使用 * 作为通配符
+# 5. 使用 ! 前缀可以强制包含文件
+# 6. 路径分隔符在所有平台上都使用 /
+# =============================================================================
